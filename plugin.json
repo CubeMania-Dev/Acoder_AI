@@ -1,0 +1,11 @@
+{
+  "id": "dev.acoder",
+  "name": "Acoder AI",
+  "version": "1.0.0",
+  "author": "CubeMania",
+  "description": "AI Assistant powered by OpenRouter",
+  "icon": "icon.png",
+  "price": "free",
+  "files": ["lib/markdown-it.min.js"],
+  "minVersionCode": 290
+}
